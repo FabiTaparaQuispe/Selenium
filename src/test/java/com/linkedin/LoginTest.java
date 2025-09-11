@@ -38,7 +38,7 @@ public class LoginTest {
         // Wait for the submit button and click
         WebElement submitButton = wait.until(
                 ExpectedConditions.elementToBeClickable(By.cssSelector("button[type='submit']"))
-                
+
         );
         submitButton.click();
     }
